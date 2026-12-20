@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -93,9 +94,16 @@
       margin-bottom: 6px;
     }
 
-    p {
+    p,
+    li {
       font-size: 14px;
       color: rgba(255, 244, 214, 0.9);
+    }
+
+    ul {
+      margin: 8px 0 4px 18px;
+      display: grid;
+      gap: 6px;
     }
 
     a {
@@ -155,67 +163,152 @@
     }
 
     @media (max-width: 540px) {
-      header, main {
+
+      header,
+      main {
         padding: 18px;
       }
+
       h1 {
         font-size: 23px;
       }
     }
   </style>
 </head>
+
 <body>
   <div class="container">
     <header>
       <div class="badge">QODE SYSTEM · Trap Door</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Package ID: trapdoor.qodesystem.com &middot; Last updated: December 20, 2026</p>
+      <p class="meta">Package ID: trapdoor.qodesystem.com &middot; Last updated: 20 December 2026</p>
     </header>
 
     <main>
       <section>
-        <h2>1. Data We Collect (None by QODE SYSTEM)</h2>
+        <h2>1. Information We Collect</h2>
         <p>
-          <strong>Trap Door</strong> does not require an account, login, name, phone number, or personal profile.
-          <strong>QODE SYSTEM</strong> does not collect, sell, or store any personal data on external servers.
-          All game progress&mdash;including unlocked stages, coins, death count, unlocked characters, and sound settings&mdash;is stored locally on your device only.
+          <strong>Trap Door</strong> does not require an account or login. We do <strong>not</strong> collect your name,
+          email address, phone number, contacts, or exact GPS location.
+        </p>
+        <ul>
+          <li>
+            <strong>Gameplay data stored locally on your device:</strong> Your unlocked stages, coins, death counts,
+            unlocked characters, sound settings, Daily Trial completion date, and reward/review flags are saved only on
+            your device using local storage and are not sent to our servers.
+          </li>
+          <li>
+            <strong>Anonymous usage data (Google Analytics for Firebase):</strong> In release builds, we log anonymous
+            gameplay events such as level started/completed, deaths per level, time taken, level skips, Daily Trial
+            starts/completions, ads shown or completed, button clicks (Follow Us, Rate Us), and in-app purchase events.
+            Firebase Analytics also automatically collects device and app information such as device model, OS version,
+            app version, country/region, language, and an app instance ID.
+          </li>
+          <li>
+            <strong>Crash and error reports (Firebase Crashlytics):</strong> In release builds, if the app crashes or
+            encounters a fatal error, Crashlytics collects crash logs, device model, OS version, and app state at the
+            time of the crash.
+          </li>
+          <li>
+            <strong>Advertising data (Google AdMob):</strong> We show banner, interstitial, and optional rewarded video
+            ads through Google AdMob, which may collect your Advertising ID, approximate IP-based location, and ad
+            interaction data to show and measure ads.
+          </li>
+          <li>
+            <strong>Purchase information (Google Play Billing):</strong> Optional coin pack purchases are handled
+            entirely by Google Play Billing. QODE SYSTEM never sees or stores your payment card or bank details.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Why We Collect It</h2>
+        <p>
+          We use this information to fix crashes and bugs, identify levels that are broken or too difficult, improve
+          game balance and features, understand how the game is played, and display and measure ads that keep Trap Door
+          free to play.
         </p>
       </section>
 
       <section>
-        <h2>2. Google AdMob (Advertising)</h2>
+        <h2>3. How the Data Is Shared</h2>
         <p>
-          We use <strong>Google AdMob</strong> to display banner ads, interstitial breaks, and optional rewarded video ads.
-          Google AdMob may automatically collect device identifiers (such as the Advertising ID), approximate IP-based location, app diagnostics, and ad interaction data to deliver and measure ads in accordance with
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>.
+          We do <strong>not</strong> sell your personal data. Data is shared only with the third-party service providers
+          needed to operate the game:
+        </p>
+        <ul>
+          <li>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy
+              Policy</a> (Google LLC)
+          </li>
+          <li>
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase
+              Privacy and Security Information</a> (Google Analytics for Firebase &amp; Firebase Crashlytics)
+          </li>
+          <li>
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank"
+              rel="noopener noreferrer">How Google Uses Information From Sites or Apps That Use Our Services</a> (Google
+            AdMob / Google Ads)
+          </li>
+          <li>
+            Google Play Billing &amp; Google Play In-App Review (governed by Google&rsquo;s Privacy Policy above)
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Data Retention and Your Controls</h2>
+        <ul>
+          <li>
+            <strong>Analytics retention:</strong> Anonymous event data in Google Analytics for Firebase is retained for
+            up to <strong>14 months</strong>.
+          </li>
+          <li>
+            <strong>Advertising ID controls:</strong> You can reset or limit your Advertising ID at any time in Android
+            by opening <strong>Settings &gt; Google &gt; Ads</strong>.
+          </li>
+          <li>
+            <strong>Local data removal:</strong> Uninstalling Trap Door or clearing the app&rsquo;s storage in Android
+            settings permanently deletes all locally saved game progress.
+          </li>
+          <li>
+            <strong>Questions or deletion requests:</strong> You can contact us using the email below to ask questions
+            or request deletion of any data linked to your app instance.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Children&rsquo;s Privacy</h2>
+        <!-- TODO: Confirm your Google Play Console Target Audience / Families Policy age group and configure AdMob child-directed settings (tagForChildDirectedTreatment) in AdService if the app targets children under 13. -->
+        <p>
+          Trap Door does not knowingly collect personal information (such as names, emails, or phone numbers) from
+          children. In the current app configuration, standard Google AdMob and Firebase SDKs are used without custom
+          child-directed ad tags in code. If you are a parent or guardian and believe your child has provided personal
+          data, please contact us so we can help remove it.
         </p>
       </section>
 
       <section>
-        <h2>3. Google Play Billing (In-App Purchases)</h2>
+        <h2>6. Social Links (Instagram &amp; Facebook)</h2>
         <p>
-          Optional coin packs are processed securely through <strong>Google Play Billing</strong>.
-          QODE SYSTEM never receives, processes, or stores your credit card, bank account, or payment credentials.
+          Tapping the Follow Us buttons opens our official Instagram or Facebook page in the social app or your browser.
+          Those platforms are operated independently and have their own privacy policies. QODE SYSTEM does not receive
+          any account or personal data from Instagram or Facebook.
         </p>
       </section>
 
       <section>
-        <h2>4. Children&rsquo;s Privacy &amp; Data Removal</h2>
+        <h2>7. Changes to This Policy</h2>
         <p>
-          We do not knowingly collect personal information from children. Because your game progress is stored locally on your device, you can delete all saved game data at any time by clearing the app&rsquo;s storage in your Android settings or uninstalling Trap Door.
-        </p>
-      </section>
-
-      <section>
-        <h2>5. Changes to This Policy</h2>
-        <p>
-          We may update this Privacy Policy if new features or third-party services are added. Any updates will be posted on this page with a revised date.
+          We may update this Privacy Policy from time to time if new features or third-party services are added. Any
+          updates will be posted on this page with a revised &ldquo;Last updated&rdquo; date.
         </p>
       </section>
 
       <div class="contact-box">
         <div>
-          <div class="contact-label">Contact Us</div>
+          <div class="contact-label">Contact QODE SYSTEM</div>
           <div class="contact-email">contact@qodesystem.com</div>
         </div>
         <a class="btn" href="mailto:contact@qodesystem.com">Email QODE SYSTEM</a>
@@ -227,4 +320,5 @@
     </footer>
   </div>
 </body>
+
 </html>
