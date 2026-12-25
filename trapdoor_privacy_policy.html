@@ -181,7 +181,7 @@
     <header>
       <div class="badge">QODE SYSTEM · Trap Door</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Package ID: trapdoor.qodesystem.com &middot; Last updated: 20 December 2026</p>
+      <p class="meta">Package ID: trapdoor.qodesystem.com &middot; Last updated: 25 December 2026</p>
     </header>
 
     <main>
@@ -194,15 +194,15 @@
         <ul>
           <li>
             <strong>Gameplay data stored locally on your device:</strong> Your unlocked stages, coins, death counts,
-            unlocked characters, sound settings, Daily Trial completion date, and reward/review flags are saved only on
+            unlocked characters, sound settings, custom control layouts, and reward/review flags are saved only on
             your device using local storage and are not sent to our servers.
           </li>
           <li>
             <strong>Anonymous usage data (Google Analytics for Firebase):</strong> In release builds, we log anonymous
-            gameplay events such as level started/completed, deaths per level, time taken, level skips, Daily Trial
-            starts/completions, ads shown or completed, button clicks (Follow Us, Rate Us), and in-app purchase events.
-            Firebase Analytics also automatically collects device and app information such as device model, OS version,
-            app version, country/region, language, and an app instance ID.
+            gameplay events such as level started/completed/failed, deaths per level, time taken, level skips, ads
+            shown or completed, button clicks (Follow Us, Rate Us), and in-app purchase events. Firebase Analytics also
+            automatically collects device and app information such as device model, OS version, app version,
+            country/region, language, and an app instance ID.
           </li>
           <li>
             <strong>Crash and error reports (Firebase Crashlytics):</strong> In release builds, if the app crashes or
@@ -279,13 +279,14 @@
       </section>
 
       <section>
-        <h2>5. Children&rsquo;s Privacy</h2>
-        <!-- TODO: Confirm your Google Play Console Target Audience / Families Policy age group and configure AdMob child-directed settings (tagForChildDirectedTreatment) in AdService if the app targets children under 13. -->
+        <h2>5. Children&rsquo;s Privacy &amp; Age Signals</h2>
         <p>
           Trap Door does not knowingly collect personal information (such as names, emails, or phone numbers) from
-          children. In the current app configuration, standard Google AdMob and Firebase SDKs are used without custom
-          child-directed ad tags in code. If you are a parent or guardian and believe your child has provided personal
-          data, please contact us so we can help remove it.
+          children. On supported Android devices, the app checks Google Play Age Signals once per session in memory
+          only (never saved or logged to Analytics or Crashlytics) and automatically switches Google AdMob to
+          non-personalized, under-age-of-consent ad settings when the user is under 18 or supervised. If you are a
+          parent or guardian and believe your child has provided personal data, please contact us so we can help remove
+          it.
         </p>
       </section>
 
